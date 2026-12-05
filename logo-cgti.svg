@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 250" role="img" aria-labelledby="title">
+  <title id="title">UCAB Coordinación General de Tecnología de la Información Guayana</title>
+  <rect width="2000" height="250" fill="#fff"/>
+  <g fill="#090909" font-family="Arial, Helvetica, sans-serif">
+    <text x="12" y="188" font-size="168" font-weight="400" letter-spacing="-8">UCAB</text>
+  </g>
+  <g>
+    <path fill="#edc13e" d="M476 20h8v24l25 35v91l-25 39v24h-8v-24l-25-39V79l25-35z"/>
+    <path fill="#39a9cf" d="M544 20h8v24l25 35v91l-25 39v24h-8v-24l-25-39V79l25-35z"/>
+    <path fill="#34733f" d="M612 20h8v24l25 35v91l-25 39v24h-8v-24l-25-39V79l25-35z"/>
+  </g>
+  <path d="M713 20v216" fill="none" stroke="#222" stroke-width="8"/>
+  <g fill="#222" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="400" letter-spacing="5">
+    <text x="808" y="65">COORDINACIÓN GENERAL DE</text>
+    <text x="808" y="145">TECNOLOGÍA DE LA INFORMACIÓN</text>
+    <text x="808" y="225">GUAYANA</text>
+  </g>
+</svg>
