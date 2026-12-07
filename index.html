@@ -14,10 +14,9 @@
 
   <style>
     :root {
-      --ucab-blue: #0c578e;
-      --ucab-cyan: #37b4e3;
-      --ucab-yellow: #ffd033;
-      --ucab-green: #027935;
+      --ucab-yellow: #ffc526;
+      --ucab-blue: #40b4e5;
+      --ucab-green: #047732;
       --bg-page: #f5f6f8;
       --bg-card: #ffffff;
       --bg-subtle: #f8fafc;
@@ -60,8 +59,8 @@
       grid-template-columns: repeat(3, 1fr);
     }
 
-    .tricolor-bar .cyan { background-color: var(--ucab-cyan); }
     .tricolor-bar .yellow { background-color: var(--ucab-yellow); }
+    .tricolor-bar .blue { background-color: var(--ucab-blue); }
     .tricolor-bar .green { background-color: var(--ucab-green); }
 
     h1, h2, h3, .tagline {
@@ -143,7 +142,7 @@
       justify-content: space-between;
       padding: 1.5rem;
       border: 1px solid var(--border-light);
-      border-top: 3px solid var(--ucab-cyan);
+      border-top: 3px solid var(--ucab-blue);
       border-radius: 4px;
       background-color: var(--bg-subtle);
       text-align: center;
@@ -254,8 +253,8 @@
 <body>
   <main class="document-card">
     <div class="tricolor-bar" aria-hidden="true">
-      <div class="cyan"></div>
       <div class="yellow"></div>
+      <div class="blue"></div>
       <div class="green"></div>
     </div>
 
